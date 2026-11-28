@@ -1,0 +1,10 @@
+[project]
+name = "ix-floor-tools"
+version = "0.1.0"
+description = "Floor / 3D texture generators for ix. Tileable plates for UE materials."
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26", "pillow>=10.0"]
+
+[tool.pytest.ini_options]
+pythonpath = ["textures"]
+testpaths = ["tests"]

@@ -173,6 +173,7 @@ Point Cursor Models at `http://127.0.0.1:11434/v1`. Full steps: `docs/local-setu
 - `docs/architecture.md`
 - `docs/security.md`
 - `docs/local-setup.md`
+- `docs/ue5.md` — UE OSC / Niagara first slice; Floor texture plates in `tools/floor/`
 - `docs/crate.md` — how the crate work actually ran (commands, scars, STEMIT)
 - [ixamal/stems](https://github.com/ixamal/stems) — the stem factory STEMIT calls
 - [ixamal/stage](https://github.com/ixamal/stage) — Blender visuals and `bpy` (GPL; not in ix)

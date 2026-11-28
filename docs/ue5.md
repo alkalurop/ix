@@ -13,3 +13,13 @@ Do this on the Mac. This cloud workspace cannot run UE.
 6. Optional: Unreal MCP via global `~/.cursor/mcp.json` (see `schemas/mcp.example.json`).
 
 Houdini HDAs and NanoVDB are later. Niagara cache is the v1 path on Apple Silicon.
+
+## Floor textures
+
+Tileable plates for UE materials live in `tools/floor/`. Op-art wave (seed 11 is the approved look). 8K for the stage plate; `--size 4096` for 4K. Tileable by construction (integer-frequency warps on a 2π torus).
+
+```bash
+python3 tools/floor/textures/opwave.py --size 8192 --seed 11 --warp 2.0 --calm 0.5 --calm-y 0.42 --calm-width 0.6 --out wave.png
+```
+
+Usage: `tools/floor/README.md`. Generated PNGs stay off git.
