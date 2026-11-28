@@ -53,6 +53,9 @@ mcp_scripts/private/
 # Agent scratch
 agent-tools/
 
+# Generated Floor texture renders
+tools/floor/**/*.png
+
 # Crate reports stay off-repo (~/local_tools/crate/reports)
 crate/reports/
 
