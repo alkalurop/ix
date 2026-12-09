@@ -1,0 +1,46 @@
+Alkalurops Pitch 2027 — slide skeleton only
+Copy each block into Figma. Full source: pitch-alkalurops-2027-bundle.md
+
+=== TITLE ===
+Alkalurops
+Real-Time Visual Instruments
+
+=== SLIDE 1 · BABYLON ===
+CRATER
+how it sorts and genres
+
+STEMIT
+split with known open source — split by new CLI and CI and apps to batch outside Rekordbox or Traktor or NUO-Stems
+
+fuse with CRATER using Shazam API official from Apple and other music identifiers
+
+room: identifiers · stem-split grouping
+
+=== SLIDE 2 · emc² ===
+how lights and panels work
+
+OSC
+light intensity
+RGB driven by vibe test
+ARKit vibe driver
+
+videos and icons on slide
+
+=== SLIDE 3 · Unreal ===
+performant gfx with emc²
+
+=== SLIDE 4 · Scale ===
+escalate from small-scale light kit to Las Vegas Sphere — vibe and big-room GFX for any musical performance
+
+=== SLIDE 5 · Python / ixamal ===
+we built with Python in ixamal
+example links and ideas, exec level
+github.com/ixamal — ix · stems · emc2 · grid · blackhole
+
+=== SLIDE 6 · macOS + iOS apps ===
+macOS apps and iOS apps
+ideation for small one-time exchanges on Apple Store
+
+=== SLIDE 7 · platforms ===
+extend to Windows and Mac for DJs and musicians
+input vibe: Android or iOS
